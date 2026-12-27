@@ -12,7 +12,6 @@ body {
   scroll-behavior: smooth;
 }
 
-/* ================= HEADER (FIXED ON SCROLL) ================= */
 .site-header {
   position: fixed;
   top: 16px;
@@ -111,7 +110,6 @@ body {
   white-space: nowrap;
 }
 
-/* ================= INLINE ICONS ================= */
 .inline-icon {
   width: 18px;
   height: 18px;
@@ -128,7 +126,6 @@ body {
   margin: 0 3px;
 }
 
-/* ================= HERO SECTION ================= */
 .hero-wrapper {
   position: relative;
   overflow: hidden;
@@ -334,7 +331,6 @@ body {
   border-top: 5px solid #000000;
 }
 
-/* ================= LATEST ARTICLES ================= */
 .articles-wrapper {
   background-color: #f5f5f5;
   width: 100%;
@@ -562,7 +558,6 @@ body {
   box-shadow: 2px 2px 0 #000000;
 }
 
-/* ================= SIDEBAR ================= */
 .articles-sidebar {
   flex: 0 0 340px;
   position: sticky;
@@ -676,7 +671,6 @@ body {
   background-color: #f3e8ff;
 }
 
-/* ================= MEET THE AUTHORS (3 IN ONE ROW) ================= */
 .authors-wrapper {
   position: relative;
   overflow: hidden;
@@ -846,7 +840,6 @@ body {
   object-fit: contain;
 }
 
-/* ================= COMMUNITY SECTION ================= */
 .community-wrapper {
   background-color: #f5f5f5;
   width: 100%;
@@ -1045,7 +1038,6 @@ body {
   font-size: 13px;
 }
 
-/* ================= FOOTER ================= */
 .main-footer {
   background-color: #000000;
   color: #ffffff;
